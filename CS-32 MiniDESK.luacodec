@@ -1,0 +1,11 @@
+version={1,0,0}
+
+function remote_supported_control_surfaces()
+	local surfaces =		{
+			{ manufacturer="JLCooper", model="CS-32 MiniDESK",
+				source="CS-32 MiniDESK.lua", picture="CS-32 MiniDESK.png", 
+				in_ports={{description="In Port"}}, out_ports={{description="Out Port", optional=true}},
+				has_keyboard=false,
+				setup_info_text="" },
+		}	return surfaces
+end

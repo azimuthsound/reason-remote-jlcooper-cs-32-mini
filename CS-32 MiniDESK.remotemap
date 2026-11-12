@@ -1,0 +1,241 @@
+Propellerhead Remote Mapping File
+File Format Version	1.0.0
+Control Surface Manufacturer	JLCooper
+Control Surface Model	CS-32 MiniDESK
+Map Version	1.0.0
+
+
+Scope	Propellerheads	Reason Master Section			
+//	Control Surface Item	Key	Remotable Item	Scale	Mode
+//FADERS					
+Map	Fader 1		Channel 1 Level		
+Map	Fader 2		Channel 2 Level		
+Map	Fader 3		Channel 3 Level		
+Map	Fader 4		Channel 4 Level		
+Map	Fader 5		Channel 5 Level		
+Map	Fader 6		Channel 6 Level		
+Map	Fader 7		Channel 7 Level		
+Map	Fader 8		Channel 8 Level		
+Map	Fader 9		Channel 9 Level		
+Map	Fader 10		Channel 10 Level		
+Map	Fader 11		Channel 11 Level		
+Map	Fader 12		Channel 12 Level		
+Map	Fader 13		Channel 13 Level		
+Map	Fader 14		Channel 14 Level		
+Map	Fader 15		Channel 15 Level		
+Map	Fader 16		Channel 16 Level		
+Map	Fader 17		Channel 17 Level		
+Map	Fader 18		Channel 18 Level		
+Map	Fader 19		Channel 19 Level		
+Map	Fader 20		Channel 20 Level		
+Map	Fader 21		Channel 21 Level		
+Map	Fader 22		Channel 22 Level		
+Map	Fader 23		Channel 23 Level		
+Map	Fader 24		Channel 24 Level		
+Map	Fader 25		Channel 25 Level		
+Map	Fader 26		Channel 26 Level		
+Map	Fader 27		Channel 27 Level		
+Map	Fader 28		Channel 28 Level		
+Map	Fader 29		Channel 29 Level		
+Map	Fader 30		Channel 30 Level		
+Map	Fader 31		Channel 31 Level		
+Map	Fader 32		Channel 32 Level		
+//TRACK SELECT					
+//Map	Track Select 1				
+//Map	Track Select 2				
+//Map	Track Select 3				
+//Map	Track Select 4				
+//Map	Track Select 5				
+//Map	Track Select 6				
+//Map	Track Select 7				
+//Map	Track Select 8				
+//Map	Track Select 9				
+//Map	Track Select 10				
+//Map	Track Select 11				
+//Map	Track Select 12				
+//Map	Track Select 13				
+//Map	Track Select 14				
+//Map	Track Select 15				
+//Map	Track Select 16				
+//Map	Track Select 17				
+//Map	Track Select 18				
+//Map	Track Select 19				
+//Map	Track Select 20				
+//Map	Track Select 21				
+//Map	Track Select 22				
+//Map	Track Select 23				
+//Map	Track Select 24				
+//Map	Track Select 25				
+//Map	Track Select 26				
+//Map	Track Select 27				
+//Map	Track Select 28				
+//Map	Track Select 29				
+//Map	Track Select 30				
+//Map	Track Select 31				
+//Map	Track Select 32				
+//LOCATE					
+//Map	Locate 1				
+//Map	Locate 2				
+//Map	Locate 3				
+//Map	Locate 4				
+//Map	Locate 5				
+//Map	Locate 6				
+//Map	Locate 7				
+//Map	Locate 8				
+//Map	Locate 9				
+//Map	Locate 10				
+//Map	Locate 11				
+//Map	Locate 12				
+//Map	Locate 13				
+//Map	Locate 14				
+//Map	Locate 15				
+//Map	Locate 16				
+//Map	Locate 17				
+//Map	Locate 18				
+//Map	Locate 19				
+//Map	Locate 20				
+//Map	Locate 21				
+//Map	Locate 22				
+//Map	Locate 23				
+//Map	Locate 24				
+//Map	Locate 25				
+//Map	Locate 26				
+//Map	Locate 27				
+//Map	Locate 28				
+//Map	Locate 29				
+//Map	Locate 30				
+//Map	Locate 31				
+//Map	Locate 32				
+//ARM					
+//Map	Arm 1				
+//Map	Arm 2				
+//Map	Arm 3				
+//Map	Arm 4				
+//Map	Arm 5				
+//Map	Arm 6				
+//Map	Arm 7				
+//Map	Arm 8				
+//Map	Arm 9				
+//Map	Arm 10				
+//Map	Arm 11				
+//Map	Arm 12				
+//Map	Arm 13				
+//Map	Arm 14				
+//Map	Arm 15				
+//Map	Arm 16				
+//Map	Arm 17				
+//Map	Arm 18				
+//Map	Arm 19				
+//Map	Arm 20				
+//Map	Arm 21				
+//Map	Arm 22				
+//Map	Arm 23				
+//Map	Arm 24				
+//Map	Arm 25				
+//Map	Arm 26				
+//Map	Arm 27				
+//Map	Arm 28				
+//Map	Arm 29				
+//Map	Arm 30				
+//Map	Arm 31				
+//Map	Arm 32				
+//PAN SELECT					
+//Map	Pan Select 1				
+//Map	Pan Select 2				
+//Map	Pan Select 3				
+//Map	Pan Select 4				
+//Map	Pan Select 5				
+//Map	Pan Select 6				
+//Map	Pan Select 7				
+//Map	Pan Select 8				
+//Map	Pan Select 9				
+//Map	Pan Select 10				
+//Map	Pan Select 11				
+//Map	Pan Select 12				
+//Map	Pan Select 13				
+//Map	Pan Select 14				
+//Map	Pan Select 15				
+//Map	Pan Select 16				
+//Map	Pan Select 17				
+//Map	Pan Select 18				
+//Map	Pan Select 19				
+//Map	Pan Select 20				
+//Map	Pan Select 21				
+//Map	Pan Select 22				
+//Map	Pan Select 23				
+//Map	Pan Select 24				
+//Map	Pan Select 25				
+//Map	Pan Select 26				
+//Map	Pan Select 27				
+//Map	Pan Select 28				
+//Map	Pan Select 29				
+//Map	Pan Select 30				
+//Map	Pan Select 31				
+//Map	Pan Select 32				
+//SOLO					
+Map	Solo 1		Channel 1 Solo		
+Map	Solo 2		Channel 2 Solo		
+Map	Solo 3		Channel 3 Solo		
+Map	Solo 4		Channel 4 Solo		
+Map	Solo 5		Channel 5 Solo		
+Map	Solo 6		Channel 6 Solo		
+Map	Solo 7		Channel 7 Solo		
+Map	Solo 8		Channel 8 Solo		
+Map	Solo 9		Channel 9 Solo		
+Map	Solo 10		Channel 10 Solo		
+Map	Solo 11		Channel 11 Solo		
+Map	Solo 12		Channel 12 Solo		
+Map	Solo 13		Channel 13 Solo		
+Map	Solo 14		Channel 14 Solo		
+Map	Solo 15		Channel 15 Solo		
+Map	Solo 16		Channel 16 Solo		
+Map	Solo 17		Channel 17 Solo		
+Map	Solo 18		Channel 18 Solo		
+Map	Solo 19		Channel 19 Solo		
+Map	Solo 20		Channel 20 Solo		
+Map	Solo 21		Channel 21 Solo		
+Map	Solo 22		Channel 22 Solo		
+Map	Solo 23		Channel 23 Solo		
+Map	Solo 24		Channel 24 Solo		
+Map	Solo 25		Channel 25 Solo		
+Map	Solo 26		Channel 26 Solo		
+Map	Solo 27		Channel 27 Solo		
+Map	Solo 28		Channel 28 Solo		
+Map	Solo 29		Channel 29 Solo		
+Map	Solo 30		Channel 30 Solo		
+Map	Solo 31		Channel 31 Solo		
+Map	Solo 32		Channel 32 Solo		
+//MUTE					
+Map	Mute 1		Channel 1 Mute		
+Map	Mute 2		Channel 2 Mute		
+Map	Mute 3		Channel 3 Mute		
+Map	Mute 4		Channel 4 Mute		
+Map	Mute 5		Channel 5 Mute		
+Map	Mute 6		Channel 6 Mute		
+Map	Mute 7		Channel 7 Mute		
+Map	Mute 8		Channel 8 Mute		
+Map	Mute 9		Channel 9 Mute		
+Map	Mute 10		Channel 10 Mute		
+Map	Mute 11		Channel 11 Mute		
+Map	Mute 12		Channel 12 Mute		
+Map	Mute 13		Channel 13 Mute		
+Map	Mute 14		Channel 14 Mute		
+Map	Mute 15		Channel 15 Mute		
+Map	Mute 16		Channel 16 Mute		
+Map	Mute 17		Channel 17 Mute		
+Map	Mute 18		Channel 18 Mute		
+Map	Mute 19		Channel 19 Mute		
+Map	Mute 20		Channel 20 Mute		
+Map	Mute 21		Channel 21 Mute		
+Map	Mute 22		Channel 22 Mute		
+Map	Mute 23		Channel 23 Mute		
+Map	Mute 24		Channel 24 Mute		
+Map	Mute 25		Channel 25 Mute		
+Map	Mute 26		Channel 26 Mute		
+Map	Mute 27		Channel 27 Mute		
+Map	Mute 28		Channel 28 Mute		
+Map	Mute 29		Channel 29 Mute		
+Map	Mute 30		Channel 30 Mute		
+Map	Mute 31		Channel 31 Mute		
+Map	Mute 32		Channel 32 Mute		
+//					
